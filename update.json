@@ -1,7 +1,7 @@
 {
-    "apkUrl":  "https://ghostzqaq.github.io/videodl/VideoDownloader_Android_v2.0.apk",
-    "sha256":  "2792C50003178BDF494D76B2CAB682FA2FE7A7C6B2F55E8BE3EDDB72BC7BF4BA",
-    "versionCode":  11,
-    "versionName":  "2.0",
-    "notes":  "v2.0：新增复制链接自动弹窗（开启无障碍 + 悬浮窗权限后，在抖音/B站复制链接时屏幕顶部弹出「去下载」按钮）；保留聚光教程、应用内更新、删除/重下、B站1080P等全部功能。"
+    "apkUrl":  "https://ghostzqaq.github.io/videodl/VideoDownloader_Android_v2.3.apk",
+    "sha256":  "30609E67FEE1CA6E880AB74300E4C5E1B8A191485FDD75B17876E25454E0B515",
+    "versionCode":  14,
+    "versionName":  "2.3",
+    "notes":  "v2.3：界面版本号只显示 Vidora v2.3，去掉内部 build 号；其余功能与 v2.2 相同。"
 }
