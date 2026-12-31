@@ -1,7 +1,7 @@
 {
-    "apkUrl":  "https://ghostzqaq.github.io/videodl/VideoDownloader_Android_v1.9.apk",
-    "sha256":  "82F6B32853897B1043F6518664EA5BAAAEA151B0B2C6208DAA57EF8D25C30F5C",
-    "versionCode":  10,
-    "versionName":  "1.9",
-    "notes":  "v1.9：应用内更新已接入 GitHub Pages，继续保留聚光教程（8步）、删除/重下、抖音与B站下载、B站登录后1080P。"
+    "apkUrl":  "https://ghostzqaq.github.io/videodl/VideoDownloader_Android_v2.0.apk",
+    "sha256":  "2792C50003178BDF494D76B2CAB682FA2FE7A7C6B2F55E8BE3EDDB72BC7BF4BA",
+    "versionCode":  11,
+    "versionName":  "2.0",
+    "notes":  "v2.0：新增复制链接自动弹窗（开启无障碍 + 悬浮窗权限后，在抖音/B站复制链接时屏幕顶部弹出「去下载」按钮）；保留聚光教程、应用内更新、删除/重下、B站1080P等全部功能。"
 }
