@@ -1,7 +1,7 @@
 {
-    "apkUrl":  "https://ghostzqaq.github.io/videodl/VideoDownloader_Android_v2.3.apk",
-    "sha256":  "30609E67FEE1CA6E880AB74300E4C5E1B8A191485FDD75B17876E25454E0B515",
-    "versionCode":  14,
-    "versionName":  "2.3",
-    "notes":  "v2.3：界面版本号只显示 Vidora v2.3，去掉内部 build 号；其余功能与 v2.2 相同。"
+    "apkUrl":  "https://ghostzqaq.github.io/videodl/VideoDownloader_Android_v2.6.apk",
+    "sha256":  "ABC8B35BB319A9145EEECB1C9E5DFB828E0C5BCFBCE7ED992D809BEEEBE910AF",
+    "versionCode":  17,
+    "versionName":  "2.6",
+    "notes":  "v2.6：教程精简为 3 步（粘贴链接、开始下载、任务列表），不再逐个介绍功能按钮；失败说明仍可从右上角 ? 查看。"
 }
